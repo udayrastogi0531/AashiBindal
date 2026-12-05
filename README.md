@@ -17,7 +17,16 @@
 
 <br/>
 
-<img src="assets/analytics-banner.gif" width="100%" alt="Animated analytics dashboard" />
+<table align="center">
+  <tr>
+    <td width="23%" align="center" valign="middle">
+      <img src="assets/aashi-bindal.jpg" width="200" alt="Portrait of Aashi Bindal" />
+    </td>
+    <td width="77%" align="center" valign="middle">
+      <img src="assets/analytics-banner.gif" width="700" alt="Aashi Bindal, aspiring data analyst. Python, SQL and Power BI with an animated analytics chart." />
+    </td>
+  </tr>
+</table>
 
 <br/>
 
