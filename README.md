@@ -1,147 +1,253 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=700&amp;size=40&amp;duration=2300&amp;color=AB83EF&amp;center=true&amp;vCenter=true&amp;repeat=false&amp;width=720&amp;height=76&amp;lines=I+am+Aashi+Bindal" alt="I am Aashi Bindal" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&repeat=false&width=900&height=75&lines=I+am+Aashi+Bindal" alt="I am Aashi Bindal" />
 
-<br />
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=21&amp;duration=2400&amp;pause=1100&amp;color=36A99D&amp;center=true&amp;vCenter=true&amp;width=730&amp;height=54&amp;lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Exploring+Data+Science+and+Applied+AI%2FML" alt="Aspiring Data Analyst · Python, SQL and Power BI · Data Science and Applied AI/ML" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=059669&center=true&vCenter=true&width=900&height=55&lines=Aspiring+Data+Analyst;Turning+raw+data+into+clear+insights;Exploring+Python+%7C+SQL+%7C+Power+BI;Learning+Data+Science+and+Applied+AI%2FML">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6EE7B7&center=true&vCenter=true&width=900&height=55&lines=Aspiring+Data+Analyst;Turning+raw+data+into+clear+insights;Exploring+Python+%7C+SQL+%7C+Power+BI;Learning+Data+Science+and+Applied+AI%2FML" alt="What I do" />
+</picture>
 
-<br />
+<br/>
 
-<strong>Turning raw datasets into analysis people can use.</strong><br />
-<sub>B.Tech CSIT · Acropolis Institute of Technology and Research, Indore · Open to analytics internships</sub>
+<img src="https://capsule-render.vercel.app/api?type=transparent&text=Explore%20with%20curiosity.%20Explain%20with%20clarity.&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&height=75&animation=fadeIn" alt="Explore with curiosity. Explain with clarity." />
 
 </div>
 
-<br />
+<br/>
+
+<img src="assets/analytics-banner.gif" width="100%" alt="Animated analytics dashboard" />
+
+<br/>
+
 
 <p align="center">
-  <img src="assets/analytics-banner.gif" width="960" alt="Animated analytics dashboard illustration showing a data visualization workflow." />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="36" alt="Python" />
+  <img src="https://img.shields.io/badge/SQL-00599C?style=for-the-badge" height="36" alt="SQL" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="36" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="36" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Power%20BI-D6A300?style=for-the-badge" height="36" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge" height="36" alt="Excel" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-30264e?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-544184?style=for-the-badge" alt="Microsoft SQL Server" />
-  <img src="https://img.shields.io/badge/Pandas-684b9e?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/Power%20BI-7453a2?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Snowflake-27645b?style=for-the-badge&amp;logo=snowflake&amp;logoColor=white" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/Snowflake-167C9D?style=for-the-badge&logo=snowflake&logoColor=white" height="36" alt="Snowflake" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge" height="36" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Core%20Java-B07219?style=for-the-badge" height="36" alt="Core Java" />
+  <img src="https://img.shields.io/badge/MERN-3C873A?style=for-the-badge&logo=mongodb&logoColor=white" height="36" alt="MERN" />
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" height="36" alt="Git & GitHub" />
 </p>
 
+
 <p align="center">
-  <a href="https://github.com/AashiBindal"><img src="https://img.shields.io/badge/GitHub-AashiBindal-30264e?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/aashi-bindal-298a65329/"><img src="https://img.shields.io/badge/LinkedIn-Connect-544184?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://leetcode.com/u/Aashiii05/"><img src="https://img.shields.io/badge/LeetCode-Aashiii05-7453a2?style=for-the-badge&amp;logo=leetcode&amp;logoColor=white" alt="LeetCode" /></a>
-  <a href="mailto:aashibindal296@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-27645b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Aashi" /></a>
+  <a href="https://www.linkedin.com/in/aashi-bindal-298a65329/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="32" alt="LinkedIn" /></a>
+  <a href="mailto:aashibindal296@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="32" alt="Email" /></a>
+  <a href="https://github.com/AashiBindal"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" height="32" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=AashiBindal&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" height="32" alt="Profile views" />
+  <a href="https://leetcode.com/u/Aashiii05/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&amp;logo=leetcode&amp;logoColor=black" height="32" alt="LeetCode" /></a>
 </p>
 
 ---
 
-## 👋 About me
+<h1 align="center">🎬 It's Intro Time</h1>
 
-I'm a CSIT undergraduate focused on **data analytics, SQL data warehousing, and dashboard development**. I use Python and SQL to clean and explore datasets, then turn the findings into reports with Power BI, Excel, or Streamlit. Healthcare analytics has given me a practical way to work through the full path from source data to business metrics.
+### I'm a CSIT student and aspiring data analyst focused on turning raw datasets into clear reports and dashboards.
 
-## 🧭 What I work on
+I study Computer Science with Information Technology at **Acropolis Institute of Technology and Research, Indore (2024–2028)**. I work with **Python, SQL, Power BI and Snowflake** across data cleaning, analysis, and visualization.
 
-<table>
-  <tr>
-    <td width="50%" valign="top"><h3>🔎 Data Analysis</h3>Data cleaning, exploration, joins, aggregations, and business reporting with Python, Pandas, and SQL.</td>
-    <td width="50%" valign="top"><h3>🗄️ Data Warehousing</h3>CSV integration, ETL, analytical modeling, and layered warehouses with SQL Server and Snowflake.</td>
-  </tr>
-  <tr>
-    <td valign="top"><h3>📊 Dashboards &amp; BI</h3>Power BI, Excel, and Streamlit for dashboards, KPI analysis, and data visualization.</td>
-    <td valign="top"><h3>🧪 Applied AI/ML</h3>Learning machine learning through practical projects, including hospital readmission risk prediction.</td>
-  </tr>
-</table>
+### What I build
 
-## 🛠️ Technical skills
+- **Analytics dashboards:** Reports for hospital visits, costs and care quality.
+- **Data warehouses:** SQL Server and Snowflake projects that take source CSVs through cleaning and modeling.
+- **SQL analysis:** Queries that explore and summarize data for reporting.
+- **Applied ML projects:** Team experience with automated hospital data processing and readmission risk prediction.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,git,github,vscode&amp;perline=8&amp;theme=dark" alt="Python, Core Java, HTML, CSS, JavaScript, Git, GitHub, and VS Code" />
-</p>
+### What I care about
 
-| Area | Tools and skills |
-| --- | --- |
-| Data analysis | Python, Pandas, NumPy, Jupyter Notebook, Excel |
-| Databases &amp; warehousing | SQL, Microsoft SQL Server, Snowflake, DBMS fundamentals |
-| Reporting &amp; visualization | Power BI, Excel, Streamlit |
-| Web development fundamentals | HTML, CSS, JavaScript, MongoDB, Express, React, Node.js |
+Understanding where the numbers come from and making the results easy to read and use.
 
-## 📂 Featured projects
+---
+
+## 🧭 Overview
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏥 <a href="https://github.com/AashiBindal/Healthcare-Intelligence-Hub-Patient-Cost-Care-Analytics">Healthcare Intelligence Hub</a></h3>
-      Layered hospital analytics warehouse and an interactive dashboard for patient visits, treatment costs, and care quality.<br /><br />
-      <code>Snowflake</code> <code>SQL</code> <code>Streamlit</code>
+      <h3>📊 Data Analytics & BI</h3>
+      Python, Pandas, NumPy, Power BI and Excel for exploratory analysis, KPI reporting and dashboards.
     </td>
     <td width="50%" valign="top">
-      <h3>🗄️ <a href="https://github.com/AashiBindal/SQL-DATA-WAREHOUSE-PROJECT">SQL Data Warehouse</a></h3>
-      Integrates ERP and CRM exports into an analytical warehouse for exploratory analysis and business reporting.<br /><br />
-      <code>SQL Server</code> <code>ETL</code> <code>Data Modeling</code>
+      <h3>🗄️ SQL & Data Warehousing</h3>
+      Microsoft SQL Server, Snowflake, ETL, data integration and analytical models for reporting.
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h3>🧪 <a href="https://github.com/AashiBindal/Hospital-Readmission-AI">Hospital Readmission AI</a></h3>
-      Team project covering hospital data cleaning, quality monitoring, and machine learning for 30-day readmission risk.<br /><br />
-      <code>ETL</code> <code>SQL Server</code> <code>Machine Learning</code>
+    <td width="50%" valign="top">
+      <h3>🌐 Full-Stack Foundations</h3>
+      HTML, CSS, JavaScript and MERN Stack fundamentals from an ANNAM.AI internship with Vicharanshala Lab.
     </td>
-    <td valign="top">
-      <h3>🔎 <a href="https://github.com/AashiBindal/SQL-for-Data-Analytics">SQL for Data Analytics</a></h3>
-      A collection of SQL Server practice queries covering foundational through advanced analytics concepts.<br /><br />
-      <code>SQL</code> <code>SQL Server</code>
+    <td width="50%" valign="top">
+      <h3>🧪 Applied AI & Machine Learning</h3>
+      Foundations in applied ML and AI, with a healthcare project that explores 30-day readmission risk.
     </td>
   </tr>
 </table>
 
-[Explore all repositories →](https://github.com/AashiBindal?tab=repositories)
+---
 
-## 🎓 Experience and education
+## 🛠 Skills
 
-**MERN Stack Development Intern · ANNAM.AI**<br />
-In collaboration with Vicharanshala Lab.
+<div align="center">
 
-**B.Tech in Computer Science with Information Technology · 2024–2028**<br />
-Acropolis Institute of Technology and Research, Indore.
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&amp;perline=5" alt="Programming languages" />
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&amp;perline=4" alt="MERN Stack fundamentals" />
+<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode&amp;perline=3" alt="Developer tools" />
 
-<details>
-<summary>Certifications and professional learning</summary>
+<br/><br/>
 
-| Course | Issuer |
-| --- | --- |
-| Foundation Course on Applied Machine Learning and AI, 30 hours | Confederation of Indian Industry (CII) |
-| Generative AI | NASSCOM |
-| Snowflake | NASSCOM |
-| Python | NPTEL |
-| MERN Stack | ANNAM.AI |
+| Area | Technologies & concepts |
+| :--- | :--- |
+| **Languages** | Python · SQL · Core Java · JavaScript |
+| **Analytics** | Pandas · NumPy · Excel · Jupyter Notebook |
+| **BI & Visualization** | Power BI · Excel · Streamlit |
+| **Warehousing** | Snowflake · SQL Server · ETL · Data Modeling |
+| **Web Fundamentals** | HTML · CSS · MongoDB · Express · React · Node.js |
+| **Developer Tools** | Git · GitHub · Visual Studio Code |
 
-</details>
+</div>
 
-## 📈 GitHub stats
+---
 
-<p align="center">
-  <a href="https://github.com/AashiBindal">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AashiBindal&amp;theme=tokyonight" />
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AashiBindal&amp;theme=default" width="760" alt="Aashi Bindal's GitHub contribution activity" />
-    </picture>
-  </a>
-</p>
+## 📂 Featured Projects
 
-<p align="center">
-  <a href="https://github.com/AashiBindal">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=AashiBindal&amp;theme=tokyonight&amp;hide_border=true" />
-      <img src="https://streak-stats.demolab.com?user=AashiBindal&amp;theme=default&amp;hide_border=true" width="490" alt="Aashi Bindal's GitHub contribution streak" />
-    </picture>
-  </a>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🏥 <a href="https://github.com/AashiBindal/Healthcare-Intelligence-Hub-Patient-Cost-Care-Analytics">Healthcare Intelligence Hub</a></h3>
+      <p align="center"><b>Patient, Cost & Care Analytics</b></p>
+      <ul>
+        <li><b>Stack:</b> Snowflake, SQL, Streamlit</li>
+        <li>Transforms hospital visit data into a layered warehouse.</li>
+        <li>Tracks visit volume, costs and care-quality metrics in a filterable dashboard.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🗄️ <a href="https://github.com/AashiBindal/SQL-DATA-WAREHOUSE-PROJECT">SQL Data Warehouse</a></h3>
+      <p align="center"><b>Business Data Warehousing & Analytics</b></p>
+      <ul>
+        <li><b>Stack:</b> SQL Server, SQL, CSV</li>
+        <li>Integrates ERP and CRM data into an analytical warehouse.</li>
+        <li>Supports exploratory analysis and business reporting.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3 align="center">🧪 <a href="https://github.com/AashiBindal/Hospital-Readmission-AI">Hospital Readmission AI</a></h3>
+      <p align="center"><b>Hospital Data Quality & Risk Prediction</b></p>
+      <ul>
+        <li><b>Stack:</b> ETL, SQL Server, machine learning</li>
+        <li>Team project that cleans and validates hospital data.</li>
+        <li>Explores 30-day readmission risk and healthcare reporting.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3 align="center">🔎 <a href="https://github.com/AashiBindal/SQL-for-Data-Analytics">SQL for Data Analytics</a></h3>
+      <p align="center"><b>Practical SQL Query Collection</b></p>
+      <ul>
+        <li><b>Stack:</b> SQL, Microsoft SQL Server</li>
+        <li>Collects SQL Server practice queries.</li>
+        <li>Covers foundational through advanced analytics concepts.</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <h3>📬 More Projects</h3>
+      <a href="https://github.com/AashiBindal?tab=repositories">Explore all repositories</a>
+    </td>
+  </tr>
+</table>
 
-## 🔭 Currently learning
+---
 
-- Advanced SQL for analytics and reporting
-- Power BI and data visualization
-- Applied data science and machine learning
+## 🔬 Research & Achievements
 
-I speak English and Hindi. Away from datasets, I enjoy sketching and solving problems on [LeetCode](https://leetcode.com/u/Aashiii05/).
+- **Applied Machine Learning and AI** foundation course (30 hours) from the Confederation of Indian Industry.
+- **NASSCOM** professional learning in Generative AI and Snowflake.
+- **NPTEL** Python certification.
+- **MERN Stack Development Internship** at ANNAM.AI in collaboration with Vicharanshala Lab.
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<a href="https://github.com/AashiBindal">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=AashiBindal&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="49%" alt="GitHub statistics" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AashiBindal&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" width="48%" alt="Top languages" />
+</a>
+
+<br/><br/>
+
+<a href="https://github.com/AashiBindal">
+  <img src="https://streak-stats.demolab.com/?user=AashiBindal&theme=tokyonight&hide_border=true&background=0D1117&stroke=58A6FF&ring=58A6FF&fire=FF7B72&currStreakLabel=58A6FF" width="98%" alt="Contribution streak" />
+</a>
+
+</div>
+
+### 🏙️ 3D Contribution City
+
+<div align="center">
+  <img src="profile-3d-city.svg" alt="3D contribution city" width="100%" />
+</div>
+
+### 🚀 Contribution Space Shooter
+
+<div align="center">
+  <img src="space-shooter.gif" alt="Contribution space shooter" width="100%" />
+</div>
+
+---
+
+## 🔭 What I'm Up To
+
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <h4>🔨 Building</h4>
+      SQL analytics projects, data warehouses and dashboards.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>📚 Exploring</h4>
+      Advanced SQL, Power BI, data visualization and applied machine learning.
+    </td>
+    <td width="33%" valign="top" align="center">
+      <h4>🎯 Goal</h4>
+      Find a data analytics internship and build experience with real datasets.
+    </td>
+  </tr>
+</table>
+
+---
+
+<div align="center">
+
+<a href="mailto:aashibindal296@gmail.com"><img src="https://img.shields.io/badge/Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/aashi-bindal-298a65329/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<br/><br/>
+
+<h2>👋 Thanks for stopping by! Let's talk data.</h2>
+
+<br/>
+
+<img src="assets/analytics-banner.gif" width="45%" alt="Animated analytics dashboard" />
+
+<br/><br/>
+
+</div>
