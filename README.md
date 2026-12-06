@@ -18,8 +18,7 @@
 <br/>
 
 <p align="center">
-  <img src="assets/aashi-bindal.jpg" width="23%" alt="Portrait of Aashi Bindal" />&nbsp;
-  <img src="assets/aashi-data-analyst-banner.gif" width="74%" alt="Aashi Bindal, aspiring data analyst. Python, SQL and Power BI with an animated data visualization." />
+  <img src="assets/aashi-data-analyst-banner.gif" width="100%" alt="Aashi Bindal, aspiring data analyst. Python, SQL and Power BI with an animated data visualization." />
 </p>
 
 <br/>
